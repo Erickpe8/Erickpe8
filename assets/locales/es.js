@@ -23,15 +23,15 @@ export default {
   },
   "hero": {
     "greeting": "Hola, soy",
-    "role": "Desarrollador Full Stack en formación",
+    "role": "Tecnólogo Desarrollador de Software · Full Stack",
     "bio": "Me apasiona la gestión de proyectos de software, la toma de requerimientos, la documentación técnica y el trabajo con equipos ágiles.",
     "viewProjects": "Ver proyectos",
     "downloadCv": "Descargar CV"
   },
   "about": {
     "title": "Sobre mí",
-    "p1": "Soy desarrollador <strong>Full Stack</strong> con enfoque en backend, apasionado por la construcción de sistemas sólidos, escalables y alineados con buenas prácticas de ingeniería de software. Actualmente curso <strong>octavo semestre de Ingeniería de Software en la FESC</strong>, soy <strong>tecnólogo en Desarrollo de Software</strong> y cuento con diplomados en <strong>Arquitecturas de Software</strong> y <strong>Desarrollo Web Fullstack</strong>, fortaleciendo constantemente mis conocimientos en desarrollo, análisis y diseño de soluciones tecnológicas.",
-    "p2": "Llevo <strong>{{experience}}</strong> de experiencia en el <strong>Laboratorio de Software de la FESC</strong>, donde me desempeñé como practicante y actualmente como <strong>Técnico Asistente en Desarrollo de Software</strong>. Disfruto participar en todas las etapas del ciclo de vida del software, desde el <strong>levantamiento de requerimientos</strong> y el <strong>análisis funcional</strong> hasta la implementación, <strong>documentación</strong> y trabajo en <strong>equipos ágiles</strong>, siempre enfocado en crear soluciones eficientes, mantenibles y de valor para las organizaciones."
+    "p1": "Soy desarrollador <strong>Full Stack</strong> con enfoque en backend, apasionado por la construcción de sistemas sólidos, escalables y alineados con buenas prácticas de ingeniería de software. Actualmente curso <strong>noveno semestre de Ingeniería de Software en la FESC</strong>, soy <strong>tecnólogo en Desarrollo de Software</strong> y cuento con diplomados en <strong>Arquitecturas de Software</strong> y <strong>Desarrollo Web Fullstack</strong>, fortaleciendo constantemente mis conocimientos en desarrollo, análisis y diseño de soluciones tecnológicas.",
+    "p2": "Cuento con <strong>{{experience}}</strong> de experiencia en el <strong>Laboratorio de Software de la FESC</strong>, donde me desempeñé como practicante y posteriormente como <strong>Tecnólogo Desarrollador de Software</strong> hasta diciembre de 2026. Participé en todas las etapas del ciclo de vida del software, desde el <strong>levantamiento de requerimientos</strong> y el <strong>análisis funcional</strong> hasta la implementación, <strong>documentación</strong> y trabajo en <strong>equipos ágiles</strong>, enfocado en crear soluciones eficientes, mantenibles y de valor para las organizaciones."
   },
   "skills": {
     "title": "Habilidades",
